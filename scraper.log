@@ -22138,3 +22138,5 @@
 2026-11-28T13:38:53+0000 INFO 2 new offer(s) found
 2026-11-28T13:38:53+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 24952
 2026-11-28T13:38:53+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 24954
+2026-11-28T21:20:12+0000 INFO Fetched page: 586 total IDs, 10 rendered details
+2026-11-28T21:20:12+0000 INFO 0 new offer(s) found
