@@ -22150,3 +22150,21 @@
 2026-11-29T18:53:53+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 24956
 2026-11-30T01:01:31+0000 INFO Fetched page: 583 total IDs, 10 rendered details
 2026-11-30T01:01:31+0000 INFO 0 new offer(s) found
+2026-11-30T09:44:45+0000 INFO Fetched page: 574 total IDs, 10 rendered details
+2026-11-30T09:44:45+0000 INFO 7 new offer(s) found
+2026-11-30T09:44:46+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Walter-Franck-Zeile 3,
+2026-11-30T09:44:46+0000 INFO Notified: ID 24957 — Walter-Franck-Zeile 3, 12353 Neukölln
+2026-11-30T09:44:46+0000 INFO Skipped (district Pankow not in allowlist): ID 24965
+2026-11-30T09:44:46+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 24966
+2026-11-30T09:44:46+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 24967
+2026-11-30T09:44:46+0000 INFO Skipped (district Steglitz-Zehlendorf not in allowlist): ID 24968
+2026-11-30T09:44:46+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Dominicuss
+2026-11-30T09:44:46+0000 INFO Notified: ID 24969 — Dominicusstraße 41, 10827 Tempelhof-Schöneberg
+2026-11-30T09:44:46+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Friedrichshain-Kreuzberg
+
+📍 Waldem
+2026-11-30T09:44:46+0000 INFO Notified: ID 24970 — Waldemarstraße 70, 10997 Friedrichshain-Kreuzberg
