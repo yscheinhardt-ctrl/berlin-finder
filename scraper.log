@@ -22330,3 +22330,60 @@
 
 📍 Mühsam
 2026-11-30T22:56:22+0000 INFO Notified: ID 25040 — Mühsamstraße 73, 10249 Friedrichshain-Kreuzberg
+2026-12-01T11:30:32+0000 INFO Fetched page: 577 total IDs, 10 rendered details
+2026-12-01T11:30:32+0000 INFO 22 new offer(s) found
+2026-12-01T11:30:32+0000 WARNING ID 25041 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:33+0000 INFO Telegram sent: 🏠 New offer (ID 25041) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:33+0000 WARNING ID 25042 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:33+0000 INFO Telegram sent: 🏠 New offer (ID 25042) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:33+0000 WARNING ID 25043 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:33+0000 INFO Telegram sent: 🏠 New offer (ID 25043) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:33+0000 WARNING ID 25044 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:34+0000 INFO Telegram sent: 🏠 New offer (ID 25044) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:34+0000 WARNING ID 25045 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:34+0000 INFO Telegram sent: 🏠 New offer (ID 25045) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:34+0000 WARNING ID 25046 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:35+0000 INFO Telegram sent: 🏠 New offer (ID 25046) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:35+0000 WARNING ID 25047 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:35+0000 INFO Telegram sent: 🏠 New offer (ID 25047) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:35+0000 WARNING ID 25048 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:36+0000 INFO Telegram sent: 🏠 New offer (ID 25048) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:36+0000 WARNING ID 25049 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:36+0000 INFO Telegram sent: 🏠 New offer (ID 25049) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:36+0000 WARNING ID 25050 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:36+0000 INFO Telegram sent: 🏠 New offer (ID 25050) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:36+0000 WARNING ID 25051 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:37+0000 INFO Telegram sent: 🏠 New offer (ID 25051) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:37+0000 WARNING ID 25052 not in top-10 details (>10 new in one window?)
+2026-12-01T11:30:37+0000 INFO Telegram sent: 🏠 New offer (ID 25052) — details not rendered, see site:
+🔗 h
+2026-12-01T11:30:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25053
+2026-12-01T11:30:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25054
+2026-12-01T11:30:38+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Lichtburgring 3, 13355 Mi
+2026-12-01T11:30:38+0000 INFO Notified: ID 25055 — Lichtburgring 3, 13355 Mitte
+2026-12-01T11:30:38+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25056
+2026-12-01T11:30:38+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25057
+2026-12-01T11:30:38+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Friedrichshain-Kreuzberg
+
+📍 Sebast
+2026-12-01T11:30:38+0000 INFO Notified: ID 25058 — Sebastianstraße 70, 10969 Friedrichshain-Kreuzberg
+2026-12-01T11:30:38+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25059
+2026-12-01T11:30:38+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25060
+2026-12-01T11:30:38+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25061
+2026-12-01T11:30:38+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Friedrichshain-Kreuzberg
+
+📍 Sebast
+2026-12-01T11:30:38+0000 INFO Notified: ID 25062 — Sebastianstraße 70, 10969 Friedrichshain-Kreuzberg
