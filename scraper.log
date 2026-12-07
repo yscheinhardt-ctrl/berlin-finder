@@ -22894,3 +22894,72 @@
 2026-12-07T09:45:52+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25320
 2026-12-07T09:45:52+0000 INFO Skipped (district Spandau not in allowlist): ID 25321
 2026-12-07T09:45:52+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25322
+2026-12-07T23:22:37+0000 INFO Fetched page: 600 total IDs, 10 rendered details
+2026-12-07T23:22:37+0000 INFO 28 new offer(s) found
+2026-12-07T23:22:37+0000 WARNING ID 25323 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:37+0000 INFO Telegram sent: 🏠 New offer (ID 25323) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:37+0000 WARNING ID 25324 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:37+0000 INFO Telegram sent: 🏠 New offer (ID 25324) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:37+0000 WARNING ID 25325 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:38+0000 INFO Telegram sent: 🏠 New offer (ID 25325) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:38+0000 WARNING ID 25326 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:38+0000 INFO Telegram sent: 🏠 New offer (ID 25326) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:38+0000 WARNING ID 25327 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:39+0000 INFO Telegram sent: 🏠 New offer (ID 25327) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:39+0000 WARNING ID 25332 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:39+0000 INFO Telegram sent: 🏠 New offer (ID 25332) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:39+0000 WARNING ID 25333 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:39+0000 INFO Telegram sent: 🏠 New offer (ID 25333) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:39+0000 WARNING ID 25335 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:40+0000 INFO Telegram sent: 🏠 New offer (ID 25335) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:40+0000 WARNING ID 25336 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:40+0000 INFO Telegram sent: 🏠 New offer (ID 25336) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:40+0000 WARNING ID 25337 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:40+0000 INFO Telegram sent: 🏠 New offer (ID 25337) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:40+0000 WARNING ID 25339 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:41+0000 INFO Telegram sent: 🏠 New offer (ID 25339) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:41+0000 WARNING ID 25340 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:41+0000 INFO Telegram sent: 🏠 New offer (ID 25340) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:41+0000 WARNING ID 25341 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:42+0000 INFO Telegram sent: 🏠 New offer (ID 25341) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:42+0000 WARNING ID 25343 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:42+0000 INFO Telegram sent: 🏠 New offer (ID 25343) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:42+0000 WARNING ID 25344 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:42+0000 INFO Telegram sent: 🏠 New offer (ID 25344) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:42+0000 WARNING ID 25346 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:43+0000 INFO Telegram sent: 🏠 New offer (ID 25346) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:43+0000 WARNING ID 25347 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:43+0000 INFO Telegram sent: 🏠 New offer (ID 25347) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:43+0000 WARNING ID 25348 not in top-10 details (>10 new in one window?)
+2026-12-07T23:22:44+0000 INFO Telegram sent: 🏠 New offer (ID 25348) — details not rendered, see site:
+🔗 h
+2026-12-07T23:22:44+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Caue
+2026-12-07T23:22:44+0000 INFO Notified: ID 25349 — Cauerstraße 16, 10587 Charlottenburg-Wilmersdorf
+2026-12-07T23:22:44+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25351
+2026-12-07T23:22:44+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25352
+2026-12-07T23:22:44+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25353
+2026-12-07T23:22:44+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25357
+2026-12-07T23:22:44+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25359
+2026-12-07T23:22:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25360
+2026-12-07T23:22:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25361
+2026-12-07T23:22:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25367
+2026-12-07T23:22:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25368
