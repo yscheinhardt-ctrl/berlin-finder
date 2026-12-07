@@ -22837,3 +22837,60 @@
 2026-12-06T19:00:47+0000 INFO 0 new offer(s) found
 2026-12-07T01:07:04+0000 INFO Fetched page: 593 total IDs, 10 rendered details
 2026-12-07T01:07:04+0000 INFO 0 new offer(s) found
+2026-12-07T09:45:45+0000 INFO Fetched page: 601 total IDs, 10 rendered details
+2026-12-07T09:45:45+0000 INFO 19 new offer(s) found
+2026-12-07T09:45:45+0000 WARNING ID 25304 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:46+0000 INFO Telegram sent: 🏠 New offer (ID 25304) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:46+0000 WARNING ID 25305 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:46+0000 INFO Telegram sent: 🏠 New offer (ID 25305) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:46+0000 WARNING ID 25306 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:46+0000 INFO Telegram sent: 🏠 New offer (ID 25306) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:46+0000 WARNING ID 25307 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:47+0000 INFO Telegram sent: 🏠 New offer (ID 25307) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:47+0000 WARNING ID 25308 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:47+0000 INFO Telegram sent: 🏠 New offer (ID 25308) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:47+0000 WARNING ID 25309 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:48+0000 INFO Telegram sent: 🏠 New offer (ID 25309) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:48+0000 WARNING ID 25310 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:48+0000 INFO Telegram sent: 🏠 New offer (ID 25310) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:48+0000 WARNING ID 25311 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:49+0000 INFO Telegram sent: 🏠 New offer (ID 25311) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:49+0000 WARNING ID 25312 not in top-10 details (>10 new in one window?)
+2026-12-07T09:45:49+0000 INFO Telegram sent: 🏠 New offer (ID 25312) — details not rendered, see site:
+🔗 h
+2026-12-07T09:45:50+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Stadtilmer
+2026-12-07T09:45:50+0000 INFO Notified: ID 25313 — Stadtilmer Weg 28A, 12279 Tempelhof-Schöneberg
+2026-12-07T09:45:50+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Lichterfel
+2026-12-07T09:45:50+0000 INFO Notified: ID 25314 — Lichterfelder Ring 124, 12279 Tempelhof-Schöneberg
+2026-12-07T09:45:51+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Tirschenre
+2026-12-07T09:45:51+0000 INFO Notified: ID 25315 — Tirschenreuther Ring 7, 12279 Tempelhof-Schöneberg
+2026-12-07T09:45:51+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Tirschenre
+2026-12-07T09:45:51+0000 INFO Notified: ID 25316 — Tirschenreuther Ring 5, 12279 Tempelhof-Schöneberg
+2026-12-07T09:45:52+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Luckeweg 1
+2026-12-07T09:45:52+0000 INFO Notified: ID 25317 — Luckeweg 17, 12279 Tempelhof-Schöneberg
+2026-12-07T09:45:52+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Luckeweg 1
+2026-12-07T09:45:52+0000 INFO Notified: ID 25318 — Luckeweg 13, 12279 Tempelhof-Schöneberg
+2026-12-07T09:45:52+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25319
+2026-12-07T09:45:52+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25320
+2026-12-07T09:45:52+0000 INFO Skipped (district Spandau not in allowlist): ID 25321
+2026-12-07T09:45:52+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25322
