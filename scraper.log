@@ -22963,3 +22963,18 @@
 2026-12-07T23:22:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25361
 2026-12-07T23:22:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25367
 2026-12-07T23:22:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25368
+2026-12-08T08:22:43+0000 INFO Fetched page: 600 total IDs, 10 rendered details
+2026-12-08T08:22:43+0000 INFO 7 new offer(s) found
+2026-12-08T08:22:43+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25370
+2026-12-08T08:22:43+0000 INFO Skipped (district Spandau not in allowlist): ID 25371
+2026-12-08T08:22:44+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Iranische Straße 4B, 1334
+2026-12-08T08:22:44+0000 INFO Notified: ID 25372 — Iranische Straße 4B, 13347 Mitte
+2026-12-08T08:22:44+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25373
+2026-12-08T08:22:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25374
+2026-12-08T08:22:44+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Hoeppnerst
+2026-12-08T08:22:44+0000 INFO Notified: ID 25375 — Hoeppnerstraße 111, 12101 Tempelhof-Schöneberg
+2026-12-08T08:22:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25376
