@@ -23068,3 +23068,81 @@
 2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25427
 2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25428
 2026-12-09T05:03:44+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25429
+2026-12-09T18:51:11+0000 INFO Fetched page: 589 total IDs, 10 rendered details
+2026-12-09T18:51:11+0000 INFO 28 new offer(s) found
+2026-12-09T18:51:11+0000 WARNING ID 25430 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:11+0000 INFO Telegram sent: 🏠 New offer (ID 25430) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:11+0000 WARNING ID 25431 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:12+0000 INFO Telegram sent: 🏠 New offer (ID 25431) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:12+0000 WARNING ID 25433 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:12+0000 INFO Telegram sent: 🏠 New offer (ID 25433) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:12+0000 WARNING ID 25434 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:13+0000 INFO Telegram sent: 🏠 New offer (ID 25434) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:13+0000 WARNING ID 25437 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:14+0000 INFO Telegram sent: 🏠 New offer (ID 25437) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:14+0000 WARNING ID 25440 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:15+0000 INFO Telegram sent: 🏠 New offer (ID 25440) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:15+0000 WARNING ID 25441 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:15+0000 INFO Telegram sent: 🏠 New offer (ID 25441) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:15+0000 WARNING ID 25443 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:16+0000 INFO Telegram sent: 🏠 New offer (ID 25443) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:16+0000 WARNING ID 25444 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:16+0000 INFO Telegram sent: 🏠 New offer (ID 25444) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:16+0000 WARNING ID 25445 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:17+0000 INFO Telegram sent: 🏠 New offer (ID 25445) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:17+0000 WARNING ID 25446 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:17+0000 INFO Telegram sent: 🏠 New offer (ID 25446) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:17+0000 WARNING ID 25447 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:18+0000 INFO Telegram sent: 🏠 New offer (ID 25447) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:18+0000 WARNING ID 25448 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:18+0000 INFO Telegram sent: 🏠 New offer (ID 25448) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:18+0000 WARNING ID 25449 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:19+0000 INFO Telegram sent: 🏠 New offer (ID 25449) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:19+0000 WARNING ID 25450 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:19+0000 INFO Telegram sent: 🏠 New offer (ID 25450) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:19+0000 WARNING ID 25451 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:20+0000 INFO Telegram sent: 🏠 New offer (ID 25451) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:20+0000 WARNING ID 25452 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:20+0000 INFO Telegram sent: 🏠 New offer (ID 25452) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:20+0000 WARNING ID 25453 not in top-10 details (>10 new in one window?)
+2026-12-09T18:51:21+0000 INFO Telegram sent: 🏠 New offer (ID 25453) — details not rendered, see site:
+🔗 h
+2026-12-09T18:51:21+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25454
+2026-12-09T18:51:21+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25455
+2026-12-09T18:51:21+0000 INFO Skipped (district Spandau not in allowlist): ID 25457
+2026-12-09T18:51:21+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 In den Bauerngärten 11
+2026-12-09T18:51:21+0000 INFO Notified: ID 25459 — In den Bauerngärten 11, 12349 Neukölln
+2026-12-09T18:51:22+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Bars
+2026-12-09T18:51:22+0000 INFO Notified: ID 25460 — Barstraße 48, 10713 Charlottenburg-Wilmersdorf
+2026-12-09T18:51:22+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25461
+2026-12-09T18:51:23+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Rudo
+2026-12-09T18:51:23+0000 INFO Notified: ID 25462 — Rudolf-Mosse-Straße 2, 14197 Charlottenburg-Wilmersdorf
+2026-12-09T18:51:23+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25463
+2026-12-09T18:51:23+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25464
+2026-12-09T18:51:23+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Am Mühlenb
+2026-12-09T18:51:23+0000 INFO Notified: ID 25465 — Am Mühlenberg 2, 10825 Tempelhof-Schöneberg
