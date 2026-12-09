@@ -23047,3 +23047,24 @@
 2026-12-08T20:40:28+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25413
 2026-12-08T20:40:28+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25415
 2026-12-08T20:40:28+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25416
+2026-12-09T05:03:43+0000 INFO Fetched page: 596 total IDs, 10 rendered details
+2026-12-09T05:03:43+0000 INFO 13 new offer(s) found
+2026-12-09T05:03:43+0000 WARNING ID 25417 not in top-10 details (>10 new in one window?)
+2026-12-09T05:03:43+0000 INFO Telegram sent: 🏠 New offer (ID 25417) — details not rendered, see site:
+🔗 h
+2026-12-09T05:03:43+0000 WARNING ID 25418 not in top-10 details (>10 new in one window?)
+2026-12-09T05:03:44+0000 INFO Telegram sent: 🏠 New offer (ID 25418) — details not rendered, see site:
+🔗 h
+2026-12-09T05:03:44+0000 WARNING ID 25419 not in top-10 details (>10 new in one window?)
+2026-12-09T05:03:44+0000 INFO Telegram sent: 🏠 New offer (ID 25419) — details not rendered, see site:
+🔗 h
+2026-12-09T05:03:44+0000 INFO Skipped (district Pankow not in allowlist): ID 25420
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25421
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25422
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25423
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25424
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25425
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25426
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25427
+2026-12-09T05:03:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25428
+2026-12-09T05:03:44+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25429
