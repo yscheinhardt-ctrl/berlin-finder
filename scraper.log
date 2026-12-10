@@ -23146,3 +23146,11 @@
 
 📍 Am Mühlenb
 2026-12-09T18:51:23+0000 INFO Notified: ID 25465 — Am Mühlenberg 2, 10825 Tempelhof-Schöneberg
+2026-12-10T07:57:44+0000 INFO Fetched page: 585 total IDs, 10 rendered details
+2026-12-10T07:57:44+0000 INFO 3 new offer(s) found
+2026-12-10T07:57:44+0000 INFO Skipped (district Steglitz-Zehlendorf not in allowlist): ID 25466
+2026-12-10T07:57:44+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25467
+2026-12-10T07:57:44+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Waldsassen
+2026-12-10T07:57:44+0000 INFO Notified: ID 25468 — Waldsassener Straße 29, 12279 Tempelhof-Schöneberg
