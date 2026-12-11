@@ -23154,3 +23154,60 @@
 
 📍 Waldsassen
 2026-12-10T07:57:44+0000 INFO Notified: ID 25468 — Waldsassener Straße 29, 12279 Tempelhof-Schöneberg
+2026-12-11T01:19:29+0000 INFO Fetched page: 571 total IDs, 10 rendered details
+2026-12-11T01:19:29+0000 INFO 22 new offer(s) found
+2026-12-11T01:19:29+0000 WARNING ID 25469 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:29+0000 INFO Telegram sent: 🏠 New offer (ID 25469) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:30+0000 WARNING ID 25471 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:30+0000 INFO Telegram sent: 🏠 New offer (ID 25471) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:30+0000 WARNING ID 25472 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:31+0000 INFO Telegram sent: 🏠 New offer (ID 25472) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:31+0000 WARNING ID 25473 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:31+0000 INFO Telegram sent: 🏠 New offer (ID 25473) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:31+0000 WARNING ID 25474 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:32+0000 INFO Telegram sent: 🏠 New offer (ID 25474) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:32+0000 WARNING ID 25476 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:32+0000 INFO Telegram sent: 🏠 New offer (ID 25476) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:32+0000 WARNING ID 25479 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:33+0000 INFO Telegram sent: 🏠 New offer (ID 25479) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:33+0000 WARNING ID 25480 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:33+0000 INFO Telegram sent: 🏠 New offer (ID 25480) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:33+0000 WARNING ID 25481 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:34+0000 INFO Telegram sent: 🏠 New offer (ID 25481) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:34+0000 WARNING ID 25482 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:35+0000 INFO Telegram sent: 🏠 New offer (ID 25482) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:35+0000 WARNING ID 25483 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:35+0000 INFO Telegram sent: 🏠 New offer (ID 25483) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:35+0000 WARNING ID 25484 not in top-10 details (>10 new in one window?)
+2026-12-11T01:19:36+0000 INFO Telegram sent: 🏠 New offer (ID 25484) — details not rendered, see site:
+🔗 h
+2026-12-11T01:19:36+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Elly-Heuss-Knapp-Straß
+2026-12-11T01:19:36+0000 INFO Notified: ID 25485 — Elly-Heuss-Knapp-Straße 40, 12355 Neukölln
+2026-12-11T01:19:36+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25486
+2026-12-11T01:19:36+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25487
+2026-12-11T01:19:37+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Knyphausenweg 8, 12349
+2026-12-11T01:19:37+0000 INFO Notified: ID 25494 — Knyphausenweg 8, 12349 Neukölln
+2026-12-11T01:19:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25495
+2026-12-11T01:19:37+0000 INFO Skipped (district Steglitz-Zehlendorf not in allowlist): ID 25496
+2026-12-11T01:19:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25501
+2026-12-11T01:19:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25502
+2026-12-11T01:19:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25504
+2026-12-11T01:19:37+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Leun
+2026-12-11T01:19:37+0000 INFO Notified: ID 25505 — Leuningerpfad 4, 13627 Charlottenburg-Wilmersdorf
