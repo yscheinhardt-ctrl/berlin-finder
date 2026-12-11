@@ -23211,3 +23211,27 @@
 
 📍 Leun
 2026-12-11T01:19:37+0000 INFO Notified: ID 25505 — Leuningerpfad 4, 13627 Charlottenburg-Wilmersdorf
+2026-12-11T16:34:42+0000 INFO Fetched page: 557 total IDs, 10 rendered details
+2026-12-11T16:34:42+0000 INFO 14 new offer(s) found
+2026-12-11T16:34:42+0000 WARNING ID 25507 not in top-10 details (>10 new in one window?)
+2026-12-11T16:34:43+0000 INFO Telegram sent: 🏠 New offer (ID 25507) — details not rendered, see site:
+🔗 h
+2026-12-11T16:34:43+0000 WARNING ID 25510 not in top-10 details (>10 new in one window?)
+2026-12-11T16:34:44+0000 INFO Telegram sent: 🏠 New offer (ID 25510) — details not rendered, see site:
+🔗 h
+2026-12-11T16:34:44+0000 WARNING ID 25511 not in top-10 details (>10 new in one window?)
+2026-12-11T16:34:44+0000 INFO Telegram sent: 🏠 New offer (ID 25511) — details not rendered, see site:
+🔗 h
+2026-12-11T16:34:44+0000 WARNING ID 25512 not in top-10 details (>10 new in one window?)
+2026-12-11T16:34:45+0000 INFO Telegram sent: 🏠 New offer (ID 25512) — details not rendered, see site:
+🔗 h
+2026-12-11T16:34:45+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25517
+2026-12-11T16:34:45+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25518
+2026-12-11T16:34:45+0000 INFO Skipped (district Spandau not in allowlist): ID 25519
+2026-12-11T16:34:45+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25521
+2026-12-11T16:34:45+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25522
+2026-12-11T16:34:45+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25523
+2026-12-11T16:34:45+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25524
+2026-12-11T16:34:45+0000 INFO Skipped (district Spandau not in allowlist): ID 25525
+2026-12-11T16:34:45+0000 INFO Skipped (district Spandau not in allowlist): ID 25526
+2026-12-11T16:34:45+0000 INFO Skipped (district Spandau not in allowlist): ID 25527
