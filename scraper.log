@@ -23246,3 +23246,75 @@
 2026-12-14T04:37:04+0000 INFO 2 new offer(s) found
 2026-12-14T04:37:04+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25532
 2026-12-14T04:37:04+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25533
+2026-12-14T21:35:12+0000 INFO Fetched page: 554 total IDs, 10 rendered details
+2026-12-14T21:35:12+0000 INFO 28 new offer(s) found
+2026-12-14T21:35:12+0000 WARNING ID 25534 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:12+0000 INFO Telegram sent: 🏠 New offer (ID 25534) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:12+0000 WARNING ID 25535 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:13+0000 INFO Telegram sent: 🏠 New offer (ID 25535) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:13+0000 WARNING ID 25536 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:13+0000 INFO Telegram sent: 🏠 New offer (ID 25536) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:13+0000 WARNING ID 25537 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:13+0000 INFO Telegram sent: 🏠 New offer (ID 25537) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:13+0000 WARNING ID 25538 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:14+0000 INFO Telegram sent: 🏠 New offer (ID 25538) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:14+0000 WARNING ID 25540 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:14+0000 INFO Telegram sent: 🏠 New offer (ID 25540) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:14+0000 WARNING ID 25541 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:15+0000 INFO Telegram sent: 🏠 New offer (ID 25541) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:15+0000 WARNING ID 25542 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:15+0000 INFO Telegram sent: 🏠 New offer (ID 25542) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:15+0000 WARNING ID 25543 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:15+0000 INFO Telegram sent: 🏠 New offer (ID 25543) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:15+0000 WARNING ID 25544 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:16+0000 INFO Telegram sent: 🏠 New offer (ID 25544) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:16+0000 WARNING ID 25545 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:16+0000 INFO Telegram sent: 🏠 New offer (ID 25545) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:16+0000 WARNING ID 25546 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:17+0000 INFO Telegram sent: 🏠 New offer (ID 25546) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:17+0000 WARNING ID 25547 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:17+0000 INFO Telegram sent: 🏠 New offer (ID 25547) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:17+0000 WARNING ID 25548 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:18+0000 INFO Telegram sent: 🏠 New offer (ID 25548) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:18+0000 WARNING ID 25549 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:18+0000 INFO Telegram sent: 🏠 New offer (ID 25549) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:18+0000 WARNING ID 25550 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:18+0000 INFO Telegram sent: 🏠 New offer (ID 25550) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:18+0000 WARNING ID 25551 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:19+0000 INFO Telegram sent: 🏠 New offer (ID 25551) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:19+0000 WARNING ID 25553 not in top-10 details (>10 new in one window?)
+2026-12-14T21:35:19+0000 INFO Telegram sent: 🏠 New offer (ID 25553) — details not rendered, see site:
+🔗 h
+2026-12-14T21:35:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25554
+2026-12-14T21:35:20+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Ackerstraße 116A, 13355 M
+2026-12-14T21:35:20+0000 INFO Notified: ID 25555 — Ackerstraße 116A, 13355 Mitte
+2026-12-14T21:35:20+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Lipschitzallee 43, 123
+2026-12-14T21:35:20+0000 INFO Notified: ID 25556 — Lipschitzallee 43, 12353 Neukölln
+2026-12-14T21:35:20+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25557
+2026-12-14T21:35:20+0000 INFO Skipped (district Steglitz-Zehlendorf not in allowlist): ID 25559
+2026-12-14T21:35:20+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25560
+2026-12-14T21:35:20+0000 INFO Skipped (district Spandau not in allowlist): ID 25561
+2026-12-14T21:35:20+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25562
+2026-12-14T21:35:20+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25563
+2026-12-14T21:35:20+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25564
