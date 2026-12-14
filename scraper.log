@@ -23242,3 +23242,7 @@
 2026-12-13T00:22:45+0000 INFO 0 new offer(s) found
 2026-12-13T13:40:53+0000 INFO Fetched page: 546 total IDs, 10 rendered details
 2026-12-13T13:40:53+0000 INFO 0 new offer(s) found
+2026-12-14T04:37:04+0000 INFO Fetched page: 544 total IDs, 10 rendered details
+2026-12-14T04:37:04+0000 INFO 2 new offer(s) found
+2026-12-14T04:37:04+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25532
+2026-12-14T04:37:04+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25533
