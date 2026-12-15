@@ -23318,3 +23318,45 @@
 2026-12-14T21:35:20+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25562
 2026-12-14T21:35:20+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25563
 2026-12-14T21:35:20+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25564
+2026-12-15T15:40:32+0000 INFO Fetched page: 537 total IDs, 10 rendered details
+2026-12-15T15:40:32+0000 INFO 17 new offer(s) found
+2026-12-15T15:40:32+0000 WARNING ID 25566 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:33+0000 INFO Telegram sent: 🏠 New offer (ID 25566) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:33+0000 WARNING ID 25568 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:33+0000 INFO Telegram sent: 🏠 New offer (ID 25568) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:33+0000 WARNING ID 25569 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:34+0000 INFO Telegram sent: 🏠 New offer (ID 25569) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:34+0000 WARNING ID 25573 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:34+0000 INFO Telegram sent: 🏠 New offer (ID 25573) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:34+0000 WARNING ID 25574 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:34+0000 INFO Telegram sent: 🏠 New offer (ID 25574) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:34+0000 WARNING ID 25578 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:35+0000 INFO Telegram sent: 🏠 New offer (ID 25578) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:35+0000 WARNING ID 25579 not in top-10 details (>10 new in one window?)
+2026-12-15T15:40:35+0000 INFO Telegram sent: 🏠 New offer (ID 25579) — details not rendered, see site:
+🔗 h
+2026-12-15T15:40:35+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25580
+2026-12-15T15:40:35+0000 INFO Skipped (district Steglitz-Zehlendorf not in allowlist): ID 25581
+2026-12-15T15:40:37+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Graunstraße 12, 13355 Mit
+2026-12-15T15:40:37+0000 INFO Notified: ID 25582 — Graunstraße 12, 13355 Mitte
+2026-12-15T15:40:37+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Graunstraße 12, 13355 Mit
+2026-12-15T15:40:37+0000 INFO Notified: ID 25583 — Graunstraße 12, 13355 Mitte
+2026-12-15T15:40:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25584
+2026-12-15T15:40:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25586
+2026-12-15T15:40:37+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Turiner Straße 6, 13347 M
+2026-12-15T15:40:37+0000 INFO Notified: ID 25587 — Turiner Straße 6, 13347 Mitte
+2026-12-15T15:40:37+0000 INFO Skipped (district Spandau not in allowlist): ID 25589
+2026-12-15T15:40:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25590
+2026-12-15T15:40:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25591
