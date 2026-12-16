@@ -23368,3 +23368,57 @@
 2026-12-16T07:28:59+0000 INFO Notified: ID 25596 — Schlangenbader Straße 35, 14197 Charlottenburg-Wilmersdorf
 2026-12-16T07:28:59+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25597
 2026-12-16T07:28:59+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25598
+2026-12-16T18:16:28+0000 INFO Fetched page: 535 total IDs, 10 rendered details
+2026-12-16T18:16:28+0000 INFO 24 new offer(s) found
+2026-12-16T18:16:28+0000 WARNING ID 25599 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:29+0000 INFO Telegram sent: 🏠 New offer (ID 25599) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:29+0000 WARNING ID 25600 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:30+0000 INFO Telegram sent: 🏠 New offer (ID 25600) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:30+0000 WARNING ID 25601 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:30+0000 INFO Telegram sent: 🏠 New offer (ID 25601) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:30+0000 WARNING ID 25602 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:31+0000 INFO Telegram sent: 🏠 New offer (ID 25602) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:31+0000 WARNING ID 25603 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:31+0000 INFO Telegram sent: 🏠 New offer (ID 25603) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:31+0000 WARNING ID 25604 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:32+0000 INFO Telegram sent: 🏠 New offer (ID 25604) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:32+0000 WARNING ID 25605 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:33+0000 INFO Telegram sent: 🏠 New offer (ID 25605) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:33+0000 WARNING ID 25606 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:33+0000 INFO Telegram sent: 🏠 New offer (ID 25606) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:33+0000 WARNING ID 25608 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:34+0000 INFO Telegram sent: 🏠 New offer (ID 25608) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:34+0000 WARNING ID 25609 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:34+0000 INFO Telegram sent: 🏠 New offer (ID 25609) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:34+0000 WARNING ID 25610 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:35+0000 INFO Telegram sent: 🏠 New offer (ID 25610) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:35+0000 WARNING ID 25611 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:35+0000 INFO Telegram sent: 🏠 New offer (ID 25611) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:35+0000 WARNING ID 25612 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:36+0000 INFO Telegram sent: 🏠 New offer (ID 25612) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:36+0000 WARNING ID 25613 not in top-10 details (>10 new in one window?)
+2026-12-16T18:16:36+0000 INFO Telegram sent: 🏠 New offer (ID 25613) — details not rendered, see site:
+🔗 h
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25615
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25617
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25618
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25619
+2026-12-16T18:16:36+0000 INFO Skipped (district Pankow not in allowlist): ID 25620
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25621
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25622
+2026-12-16T18:16:36+0000 INFO Skipped (district Steglitz-Zehlendorf not in allowlist): ID 25623
+2026-12-16T18:16:36+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25624
+2026-12-16T18:16:36+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25625
