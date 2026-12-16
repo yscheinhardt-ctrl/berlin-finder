@@ -23360,3 +23360,11 @@
 2026-12-15T15:40:37+0000 INFO Skipped (district Spandau not in allowlist): ID 25589
 2026-12-15T15:40:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25590
 2026-12-15T15:40:37+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25591
+2026-12-16T07:28:58+0000 INFO Fetched page: 529 total IDs, 10 rendered details
+2026-12-16T07:28:58+0000 INFO 3 new offer(s) found
+2026-12-16T07:28:59+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Schl
+2026-12-16T07:28:59+0000 INFO Notified: ID 25596 — Schlangenbader Straße 35, 14197 Charlottenburg-Wilmersdorf
+2026-12-16T07:28:59+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25597
+2026-12-16T07:28:59+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25598
