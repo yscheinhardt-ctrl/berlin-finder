@@ -23439,3 +23439,39 @@
 
 📍 Willdenowstraße 20, 13353
 2026-12-17T13:06:46+0000 INFO Notified: ID 25631 — Willdenowstraße 20, 13353 Mitte
+2026-12-17T18:22:35+0000 INFO Fetched page: 523 total IDs, 10 rendered details
+2026-12-17T18:22:35+0000 INFO 18 new offer(s) found
+2026-12-17T18:22:35+0000 WARNING ID 25633 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:36+0000 INFO Telegram sent: 🏠 New offer (ID 25633) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:36+0000 WARNING ID 25634 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:37+0000 INFO Telegram sent: 🏠 New offer (ID 25634) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:37+0000 WARNING ID 25635 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:38+0000 INFO Telegram sent: 🏠 New offer (ID 25635) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:38+0000 WARNING ID 25636 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:38+0000 INFO Telegram sent: 🏠 New offer (ID 25636) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:38+0000 WARNING ID 25637 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:39+0000 INFO Telegram sent: 🏠 New offer (ID 25637) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:39+0000 WARNING ID 25638 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:39+0000 INFO Telegram sent: 🏠 New offer (ID 25638) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:39+0000 WARNING ID 25639 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:40+0000 INFO Telegram sent: 🏠 New offer (ID 25639) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:40+0000 WARNING ID 25640 not in top-10 details (>10 new in one window?)
+2026-12-17T18:22:40+0000 INFO Telegram sent: 🏠 New offer (ID 25640) — details not rendered, see site:
+🔗 h
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25641
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25642
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25643
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25644
+2026-12-17T18:22:40+0000 INFO Skipped (district Spandau not in allowlist): ID 25645
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25646
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25647
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25648
+2026-12-17T18:22:40+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25649
+2026-12-17T18:22:40+0000 INFO Skipped (district Pankow not in allowlist): ID 25650
