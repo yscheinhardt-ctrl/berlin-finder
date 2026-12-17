@@ -23427,3 +23427,15 @@
 2026-12-17T00:19:14+0000 INFO Skipped (district Spandau not in allowlist): ID 25626
 2026-12-17T06:11:15+0000 INFO Fetched page: 524 total IDs, 10 rendered details
 2026-12-17T06:11:15+0000 INFO 0 new offer(s) found
+2026-12-17T13:06:45+0000 INFO Fetched page: 519 total IDs, 10 rendered details
+2026-12-17T13:06:45+0000 INFO 4 new offer(s) found
+2026-12-17T13:06:46+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Schl
+2026-12-17T13:06:46+0000 INFO Notified: ID 25628 — Schlangenbader Straße 16C, 14197 Charlottenburg-Wilmersdorf
+2026-12-17T13:06:46+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25629
+2026-12-17T13:06:46+0000 INFO Skipped (district Spandau not in allowlist): ID 25630
+2026-12-17T13:06:46+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Willdenowstraße 20, 13353
+2026-12-17T13:06:46+0000 INFO Notified: ID 25631 — Willdenowstraße 20, 13353 Mitte
