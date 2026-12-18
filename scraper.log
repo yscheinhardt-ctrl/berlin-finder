@@ -23513,3 +23513,5 @@
 2026-12-18T18:27:32+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25670
 2026-12-18T18:27:32+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25671
 2026-12-18T18:27:32+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25672
+2026-12-18T22:19:09+0000 INFO Fetched page: 509 total IDs, 10 rendered details
+2026-12-18T22:19:09+0000 INFO 0 new offer(s) found
