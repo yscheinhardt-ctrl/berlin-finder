@@ -23481,3 +23481,23 @@
 2026-12-18T01:34:09+0000 INFO 0 new offer(s) found
 2026-12-18T07:08:57+0000 INFO Fetched page: 513 total IDs, 10 rendered details
 2026-12-18T07:08:57+0000 INFO 0 new offer(s) found
+2026-12-18T13:49:24+0000 INFO Fetched page: 508 total IDs, 10 rendered details
+2026-12-18T13:49:24+0000 INFO 9 new offer(s) found
+2026-12-18T13:49:24+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25651
+2026-12-18T13:49:24+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25653
+2026-12-18T13:49:24+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25654
+2026-12-18T13:49:24+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25655
+2026-12-18T13:49:24+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25656
+2026-12-18T13:49:24+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25657
+2026-12-18T13:49:25+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Grai
+2026-12-18T13:49:25+0000 INFO Notified: ID 25658 — Grainauer Straße 15, 10777 Charlottenburg-Wilmersdorf
+2026-12-18T13:49:25+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Waldsassen
+2026-12-18T13:49:25+0000 INFO Notified: ID 25659 — Waldsassener Straße 51B, 12279 Tempelhof-Schöneberg
+2026-12-18T13:49:26+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Waldsassen
+2026-12-18T13:49:26+0000 INFO Notified: ID 25660 — Waldsassener Straße 43, 12279 Tempelhof-Schöneberg
