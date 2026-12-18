@@ -23501,3 +23501,15 @@
 
 📍 Waldsassen
 2026-12-18T13:49:26+0000 INFO Notified: ID 25660 — Waldsassener Straße 43, 12279 Tempelhof-Schöneberg
+2026-12-18T18:27:31+0000 INFO Fetched page: 512 total IDs, 10 rendered details
+2026-12-18T18:27:31+0000 INFO 7 new offer(s) found
+2026-12-18T18:27:32+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Charlottenburg-Wilmersdorf
+
+📍 Joha
+2026-12-18T18:27:32+0000 INFO Notified: ID 25661 — Johann-Georg-Straße 9A, 10709 Charlottenburg-Wilmersdorf
+2026-12-18T18:27:32+0000 INFO Skipped (district Spandau not in allowlist): ID 25662
+2026-12-18T18:27:32+0000 INFO Skipped (district Spandau not in allowlist): ID 25666
+2026-12-18T18:27:32+0000 INFO Skipped (district Spandau not in allowlist): ID 25667
+2026-12-18T18:27:32+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25670
+2026-12-18T18:27:32+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25671
+2026-12-18T18:27:32+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25672
