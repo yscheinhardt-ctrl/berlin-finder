@@ -23583,3 +23583,5 @@
 2026-12-21T15:57:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25696
 2026-12-21T15:57:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25697
 2026-12-21T15:57:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25698
+2026-12-21T22:52:45+0000 INFO Fetched page: 502 total IDs, 10 rendered details
+2026-12-21T22:52:45+0000 INFO 0 new offer(s) found
