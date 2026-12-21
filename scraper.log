@@ -23541,3 +23541,45 @@
 2026-12-21T00:43:58+0000 INFO 0 new offer(s) found
 2026-12-21T06:26:18+0000 INFO Fetched page: 503 total IDs, 10 rendered details
 2026-12-21T06:26:18+0000 INFO 0 new offer(s) found
+2026-12-21T15:57:15+0000 INFO Fetched page: 511 total IDs, 10 rendered details
+2026-12-21T15:57:15+0000 INFO 20 new offer(s) found
+2026-12-21T15:57:15+0000 WARNING ID 25674 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:15+0000 INFO Telegram sent: 🏠 New offer (ID 25674) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:15+0000 WARNING ID 25676 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:16+0000 INFO Telegram sent: 🏠 New offer (ID 25676) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:16+0000 WARNING ID 25677 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:16+0000 INFO Telegram sent: 🏠 New offer (ID 25677) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:16+0000 WARNING ID 25679 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:17+0000 INFO Telegram sent: 🏠 New offer (ID 25679) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:17+0000 WARNING ID 25681 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:17+0000 INFO Telegram sent: 🏠 New offer (ID 25681) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:17+0000 WARNING ID 25682 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:17+0000 INFO Telegram sent: 🏠 New offer (ID 25682) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:17+0000 WARNING ID 25683 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:18+0000 INFO Telegram sent: 🏠 New offer (ID 25683) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:18+0000 WARNING ID 25685 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:18+0000 INFO Telegram sent: 🏠 New offer (ID 25685) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:18+0000 WARNING ID 25686 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:19+0000 INFO Telegram sent: 🏠 New offer (ID 25686) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:19+0000 WARNING ID 25687 not in top-10 details (>10 new in one window?)
+2026-12-21T15:57:19+0000 INFO Telegram sent: 🏠 New offer (ID 25687) — details not rendered, see site:
+🔗 h
+2026-12-21T15:57:19+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25688
+2026-12-21T15:57:19+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25689
+2026-12-21T15:57:19+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25690
+2026-12-21T15:57:19+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25691
+2026-12-21T15:57:19+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25693
+2026-12-21T15:57:19+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25694
+2026-12-21T15:57:19+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25695
+2026-12-21T15:57:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25696
+2026-12-21T15:57:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25697
+2026-12-21T15:57:19+0000 INFO Skipped (district Spandau not in allowlist): ID 25698
