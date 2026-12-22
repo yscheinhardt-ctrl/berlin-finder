@@ -23587,3 +23587,17 @@
 2026-12-21T22:52:45+0000 INFO 0 new offer(s) found
 2026-12-22T03:37:47+0000 INFO Fetched page: 502 total IDs, 10 rendered details
 2026-12-22T03:37:47+0000 INFO 0 new offer(s) found
+2026-12-22T10:46:35+0000 INFO Fetched page: 497 total IDs, 10 rendered details
+2026-12-22T10:46:35+0000 INFO 9 new offer(s) found
+2026-12-22T10:46:35+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25699
+2026-12-22T10:46:35+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25701
+2026-12-22T10:46:35+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25702
+2026-12-22T10:46:35+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25703
+2026-12-22T10:46:35+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25704
+2026-12-22T10:46:35+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25705
+2026-12-22T10:46:35+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25706
+2026-12-22T10:46:35+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25707
+2026-12-22T10:46:35+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Mitte
+
+📍 Graunstraße 12, 13355 Mit
+2026-12-22T10:46:35+0000 INFO Notified: ID 25708 — Graunstraße 12, 13355 Mitte
