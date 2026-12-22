@@ -23613,3 +23613,5 @@
 2026-12-22T17:43:25+0000 INFO Notified: ID 25714 — Großbeerenstraße 3, 10963 Friedrichshain-Kreuzberg
 2026-12-22T17:43:25+0000 INFO Skipped (district Spandau not in allowlist): ID 25715
 2026-12-22T17:43:25+0000 INFO Skipped (district Spandau not in allowlist): ID 25718
+2026-12-22T22:29:48+0000 INFO Fetched page: 496 total IDs, 10 rendered details
+2026-12-22T22:29:48+0000 INFO 0 new offer(s) found
