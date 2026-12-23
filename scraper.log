@@ -23630,3 +23630,11 @@
 
 📍 Holzmindener Straße 28
 2026-12-23T09:14:15+0000 INFO Notified: ID 25723 — Holzmindener Straße 28, 12347 Neukölln
+2026-12-23T16:41:33+0000 INFO Fetched page: 494 total IDs, 10 rendered details
+2026-12-23T16:41:33+0000 INFO 6 new offer(s) found
+2026-12-23T16:41:33+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25725
+2026-12-23T16:41:33+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25727
+2026-12-23T16:41:33+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25728
+2026-12-23T16:41:33+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25729
+2026-12-23T16:41:33+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25730
+2026-12-23T16:41:33+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25731
