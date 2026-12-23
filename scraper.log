@@ -23617,3 +23617,16 @@
 2026-12-22T22:29:48+0000 INFO 0 new offer(s) found
 2026-12-23T02:49:55+0000 INFO Fetched page: 494 total IDs, 10 rendered details
 2026-12-23T02:49:55+0000 INFO 0 new offer(s) found
+2026-12-23T09:14:15+0000 INFO Fetched page: 496 total IDs, 10 rendered details
+2026-12-23T09:14:15+0000 INFO 5 new offer(s) found
+2026-12-23T09:14:15+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25719
+2026-12-23T09:14:15+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25720
+2026-12-23T09:14:15+0000 INFO Skipped (district Spandau not in allowlist): ID 25721
+2026-12-23T09:14:15+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Holzmindener Straße 26
+2026-12-23T09:14:15+0000 INFO Notified: ID 25722 — Holzmindener Straße 26B, 12347 Neukölln
+2026-12-23T09:14:15+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Holzmindener Straße 28
+2026-12-23T09:14:15+0000 INFO Notified: ID 25723 — Holzmindener Straße 28, 12347 Neukölln
