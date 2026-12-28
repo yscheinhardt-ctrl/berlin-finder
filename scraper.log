@@ -23711,3 +23711,33 @@
 2026-12-28T10:23:07+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25757
 2026-12-28T10:23:07+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25758
 2026-12-28T10:23:07+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25759
+2026-12-28T20:57:44+0000 INFO Fetched page: 514 total IDs, 10 rendered details
+2026-12-28T20:57:44+0000 INFO 14 new offer(s) found
+2026-12-28T20:57:44+0000 WARNING ID 25760 not in top-10 details (>10 new in one window?)
+2026-12-28T20:57:45+0000 INFO Telegram sent: 🏠 New offer (ID 25760) — details not rendered, see site:
+🔗 h
+2026-12-28T20:57:45+0000 WARNING ID 25762 not in top-10 details (>10 new in one window?)
+2026-12-28T20:57:45+0000 INFO Telegram sent: 🏠 New offer (ID 25762) — details not rendered, see site:
+🔗 h
+2026-12-28T20:57:45+0000 WARNING ID 25763 not in top-10 details (>10 new in one window?)
+2026-12-28T20:57:46+0000 INFO Telegram sent: 🏠 New offer (ID 25763) — details not rendered, see site:
+🔗 h
+2026-12-28T20:57:46+0000 WARNING ID 25765 not in top-10 details (>10 new in one window?)
+2026-12-28T20:57:46+0000 INFO Telegram sent: 🏠 New offer (ID 25765) — details not rendered, see site:
+🔗 h
+2026-12-28T20:57:46+0000 INFO Skipped (district Reinickendorf not in allowlist): ID 25766
+2026-12-28T20:57:46+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25767
+2026-12-28T20:57:46+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25768
+2026-12-28T20:57:46+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25770
+2026-12-28T20:57:46+0000 INFO Skipped (district Pankow not in allowlist): ID 25771
+2026-12-28T20:57:46+0000 INFO Skipped (district Spandau not in allowlist): ID 25772
+2026-12-28T20:57:46+0000 INFO Skipped (district Spandau not in allowlist): ID 25773
+2026-12-28T20:57:46+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25775
+2026-12-28T20:57:47+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Am Mühlenb
+2026-12-28T20:57:47+0000 INFO Notified: ID 25777 — Am Mühlenberg 2, 10825 Tempelhof-Schöneberg
+2026-12-28T20:57:47+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Meraner St
+2026-12-28T20:57:47+0000 INFO Notified: ID 25778 — Meraner Straße 35, 10825 Tempelhof-Schöneberg
