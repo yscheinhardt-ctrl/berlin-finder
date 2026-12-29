@@ -23761,3 +23761,9 @@
 2026-12-29T11:33:09+0000 INFO Notified: ID 25787 — Am Mühlenberg 2, 10825 Tempelhof-Schöneberg
 2026-12-29T11:33:09+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25788
 2026-12-29T11:33:09+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25789
+2026-12-29T19:02:37+0000 INFO Fetched page: 501 total IDs, 10 rendered details
+2026-12-29T19:02:37+0000 INFO 4 new offer(s) found
+2026-12-29T19:02:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25790
+2026-12-29T19:02:37+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25791
+2026-12-29T19:02:37+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25792
+2026-12-29T19:02:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25793
