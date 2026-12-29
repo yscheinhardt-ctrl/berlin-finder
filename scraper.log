@@ -23743,3 +23743,21 @@
 2026-12-28T20:57:47+0000 INFO Notified: ID 25778 — Meraner Straße 35, 10825 Tempelhof-Schöneberg
 2026-12-29T03:32:06+0000 INFO Fetched page: 513 total IDs, 10 rendered details
 2026-12-29T03:32:06+0000 INFO 0 new offer(s) found
+2026-12-29T11:33:08+0000 INFO Fetched page: 510 total IDs, 10 rendered details
+2026-12-29T11:33:08+0000 INFO 10 new offer(s) found
+2026-12-29T11:33:08+0000 INFO Skipped (district Spandau not in allowlist): ID 25780
+2026-12-29T11:33:08+0000 INFO Skipped (district Pankow not in allowlist): ID 25781
+2026-12-29T11:33:08+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25782
+2026-12-29T11:33:08+0000 INFO Skipped (district Lichtenberg not in allowlist): ID 25783
+2026-12-29T11:33:08+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25784
+2026-12-29T11:33:08+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25785
+2026-12-29T11:33:08+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Am Eichenquast 52, 123
+2026-12-29T11:33:08+0000 INFO Notified: ID 25786 — Am Eichenquast 52, 12353 Neukölln
+2026-12-29T11:33:09+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Tempelhof-Schöneberg
+
+📍 Am Mühlenb
+2026-12-29T11:33:09+0000 INFO Notified: ID 25787 — Am Mühlenberg 2, 10825 Tempelhof-Schöneberg
+2026-12-29T11:33:09+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25788
+2026-12-29T11:33:09+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25789
