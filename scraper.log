@@ -23767,3 +23767,5 @@
 2026-12-29T19:02:37+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25791
 2026-12-29T19:02:37+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25792
 2026-12-29T19:02:37+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25793
+2026-12-30T00:25:30+0000 INFO Fetched page: 501 total IDs, 10 rendered details
+2026-12-30T00:25:30+0000 INFO 0 new offer(s) found
