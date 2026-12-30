@@ -23771,3 +23771,10 @@
 2026-12-30T00:25:30+0000 INFO 0 new offer(s) found
 2026-12-30T06:58:53+0000 INFO Fetched page: 501 total IDs, 10 rendered details
 2026-12-30T06:58:53+0000 INFO 0 new offer(s) found
+2026-12-30T14:58:14+0000 INFO Fetched page: 490 total IDs, 10 rendered details
+2026-12-30T14:58:14+0000 INFO 2 new offer(s) found
+2026-12-30T14:58:14+0000 INFO Skipped (district Treptow-Köpenick not in allowlist): ID 25795
+2026-12-30T14:58:15+0000 INFO Telegram sent: 🏠 Neues Wohnungsangebot — Neukölln
+
+📍 Netzestraße 18, 12051 
+2026-12-30T14:58:15+0000 INFO Notified: ID 25797 — Netzestraße 18, 12051 Neukölln
