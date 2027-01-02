@@ -23798,3 +23798,8 @@
 2027-01-01T23:59:27+0000 INFO 0 new offer(s) found
 2027-01-02T05:51:06+0000 INFO Fetched page: 483 total IDs, 10 rendered details
 2027-01-02T05:51:06+0000 INFO 0 new offer(s) found
+2027-01-02T12:42:50+0000 INFO Fetched page: 485 total IDs, 10 rendered details
+2027-01-02T12:42:50+0000 INFO 3 new offer(s) found
+2027-01-02T12:42:50+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25800
+2027-01-02T12:42:50+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25801
+2027-01-02T12:42:50+0000 INFO Skipped (district Marzahn-Hellersdorf not in allowlist): ID 25802
